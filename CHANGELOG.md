@@ -4,7 +4,7 @@ All notable changes to opencode-dockerized. Versions follow `WRAPPER_VERSION`;
 the guard (`OPENCODE_DOCKERIZED_GUARD_VERSION`) and the policy set
 (`policies/VERSION`) carry their own counters.
 
-## Unreleased
+## 0.17.1 (2026-12-10) — toolchain refresh
 
 ### Dependencies
 - Image pins refreshed: Node 24.24.0 (security release; the image stays on
