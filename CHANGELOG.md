@@ -4,6 +4,19 @@ All notable changes to opencode-dockerized. Versions follow `WRAPPER_VERSION`;
 the guard (`OPENCODE_DOCKERIZED_GUARD_VERSION`) and the policy set
 (`policies/VERSION`) carry their own counters.
 
+## Unreleased
+
+### Dependencies
+- Image pins refreshed: Node 24.24.0 (security release; the image stays on
+  the 24.x LTS line), OpenCode 2.5.1, pnpm 12.28.0, uv 0.13.13 and
+  docker-compose-plugin 5.8.1. The debian digest, nvm, docker-ce-cli and
+  buildx were already current.
+- The pnpm installer hash is re-pinned: `get.pnpm.io/install.sh` changed
+  upstream (Linux loong64 support, musl refusals), which broke `build` at the
+  `sha256sum -c` step. The uv installer hash follows its version; its diff only
+  changes the version, URLs and checksums.
+- CI: `actions/setup-node` v7.2.0.
+
 ## 0.17.0 (2026-11-25) — session summary on run
 
 ### Changed

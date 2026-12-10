@@ -14,19 +14,19 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 ARG NVM_VERSION=v0.41.0
 ARG NVM_INSTALL_SHA256=045932fe05f0d4247c946f2ec0ec4026dbfd8ce88a5f67ea28d8ea833227f48b
 # Node.js LTS ("Krypton", 24.x) installed through nvm
-ARG NODE_VERSION=24.22.3
-ARG UV_VERSION=0.13.10
-ARG UV_INSTALL_SHA256=51781aafe6950cc659f79873e1bdca55fbb9da6e0ef650bf98093a0f0aaaf453
-ARG PNPM_VERSION=12.23.0
-ARG PNPM_INSTALL_SHA256=1bf54cf5560709ca7bd09e0676ffa6ce3ddd3db843258cbf74e67a72b783a846
+ARG NODE_VERSION=24.24.0
+ARG UV_VERSION=0.13.13
+ARG UV_INSTALL_SHA256=6a1d7a83617dc91eaf8a991bc49a9995582d729805fb49eccc4706e9066c0f4d
+ARG PNPM_VERSION=12.28.0
+ARG PNPM_INSTALL_SHA256=853da9b9fadf7304e1dfa00a2d642f6311581c4a577fa7885e599c27efd18625
 # OpenCode CLI release. `opencode-dockerized update` resolves the newest release
 # from the npm registry and passes it here; a plain build uses this pin.
-ARG OPENCODE_VERSION=2.4.1
+ARG OPENCODE_VERSION=2.5.1
 # Docker CLI packages from Docker's apt repository (versions exist for amd64 and
 # arm64 alike) and the fingerprint the repository key must have.
 ARG DOCKER_CLI_VERSION=5:29.9.3-1~debian.13~trixie
 ARG DOCKER_BUILDX_VERSION=0.39.1-1~debian.13~trixie
-ARG DOCKER_COMPOSE_VERSION=5.8.0-1~debian.13~trixie
+ARG DOCKER_COMPOSE_VERSION=5.8.1-1~debian.13~trixie
 ARG DOCKER_GPG_FINGERPRINT=9DC858229FC7DD38854AE2D88D81803C0EBFCD88
 # Changing this value invalidates every layer below it. The wrapper passes the ISO
 # week on `update`, so system packages and the toolchain are refreshed at most
